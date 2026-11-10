@@ -1,4 +1,4 @@
-# GLOW UP BEAUTY 
+# GLOWHIVE
 -------------------------------
 Es una aplicacion de comercio electronico para productos de belleza en donde ofrecemos la facilidad al comprador de tener reseñas de influencers de confianza y asesoramiento sobre el producto y cuales son las especificaciones de esa persona. Esta construida en Django + DRF, organizada en capas (presentacion -> servicio -> dominio -> persistencia) para separar responsabilidades y facilitar el testin y el mantenimiento a futuro.
 
